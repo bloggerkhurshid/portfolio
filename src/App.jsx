@@ -5,7 +5,7 @@ import { Skills } from "./components/Skills";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import { Element } from "react-scroll";
-import Footer from "./components/Footer.Jsx";
+import Footer from "./components/Footer.jsx";
 
 const App = () => {
   const [darkMode, setDarkMode] = useState(false);
@@ -15,7 +15,7 @@ const App = () => {
   };
 
   return (
-    <div darkMode={darkMode}>
+    <div className={darkMode ? "dark" : ""}>
       <Navbar darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
 
       <Element name="home">
