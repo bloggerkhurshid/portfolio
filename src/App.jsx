@@ -5,7 +5,7 @@ import { Skills } from "./components/Skills";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import { Element } from "react-scroll";
-import Footer from "./components/Footer.jsx";
+import Footer from "./components/Foot";
 
 const App = () => {
   const [darkMode, setDarkMode] = useState(false);
