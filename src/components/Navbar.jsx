@@ -13,7 +13,7 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
   const linkStyle = "cursor-pointer";
   const activeStyle = "font-bold underline";
 
-  const sections = ["home", "skills",  "about"];
+  const sections = ["home", "skills", "projects",  "about"];
 
   return (
     <div
